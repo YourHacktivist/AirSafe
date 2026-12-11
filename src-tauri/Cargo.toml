@@ -1,0 +1,51 @@
+[package]
+name = "airsafe"
+version = "2.0.0"
+license = "GPL-3.0-only"
+description = "Hidden camera and tracker detection for rentals"
+authors = ["Osiris"]
+edition = "2021"
+rust-version = "1.85"
+
+[lib]
+name = "airsafe_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time", "sync", "io-util"] }
+tokio-util = "0.7"
+futures = { version = "0.3", default-features = false, features = ["std", "async-await"] }
+btleplug = "0.13"
+uuid = "1"
+netdev = "0.48"
+simple-dns = "0.13"
+socket2 = { version = "0.6", features = ["all"] }
+dns-lookup = "2"
+regex-lite = "0.1"
+miniz_oxide = "0.9"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = [
+  "Win32_Foundation",
+  "Win32_NetworkManagement_IpHelper",
+  "Win32_NetworkManagement_Ndis",
+  "Win32_NetworkManagement_WiFi",
+  "Win32_Networking_WinSock",
+  "Win32_System_Threading",
+] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.dev.package."*"]
+opt-level = 1

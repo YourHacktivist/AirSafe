@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSBluetoothAlwaysUsageDescription</key>
+  <string>AirSafe listens to nearby Bluetooth advertisements to find trackers and cameras.</string>
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>AirSafe examines the devices of the local network to find hidden cameras.</string>
+  <key>NSBonjourServices</key>
+  <array>
+    <string>_services._dns-sd._udp</string>
+    <string>_http._tcp</string>
+    <string>_rtsp._tcp</string>
+    <string>_hap._tcp</string>
+    <string>_airplay._tcp</string>
+    <string>_googlecast._tcp</string>
+    <string>_ipp._tcp</string>
+    <string>_axis-video._tcp</string>
+    <string>_matterc._udp</string>
+    <string>_miio._udp</string>
+  </array>
+</dict>
+</plist>
