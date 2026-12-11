@@ -8,9 +8,11 @@
 
 <p align="center"><strong>Stay safe in your Airbnb rental.</strong></p>
 
+<p align="center">A project of <a href="https://sentry-agency.com"><img src="docs/sentry-mask.png" height="20" alt="" align="absmiddle">&nbsp;Sentry</a></p>
+
 AirSafe looks for hidden cameras and Bluetooth trackers when you arrive in a rental. It runs from a laptop, needs no administrator rights and does not depend on nmap. Each device found on the local network, over Bluetooth Low Energy or among nearby Wi-Fi networks gets a verdict, a probable kind and the findings that led to it.
 
-AirSafe is a project of [Sentry](https://sentry-agency.com), a French OSINT and cyber defence agency, and follows the look of its website.
+AirSafe is a project of [Sentry](https://sentry-agency.com), a French agency that maps the digital footprint of individuals and companies and helps businesses integrate artificial intelligence. The app's design follows the Sentry website.
 
 ## How it works
 
@@ -25,6 +27,8 @@ Every observation is matched against `src-tauri/data/signatures.json`, plus a fe
 AirSafe only detects devices that emit something on the network, over Bluetooth or as a Wi-Fi access point. A camera that records to an SD card without any network connection, or one that uses a mobile data link, will not show up. The scan complements a visual inspection of the rooms.
 
 ## Platforms
+
+The packages for each system are on the [releases page](https://github.com/YourHacktivist/AirSafe/releases/latest).
 
 | System | Packages | Notes |
 | --- | --- | --- |

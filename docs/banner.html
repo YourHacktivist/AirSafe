@@ -41,7 +41,7 @@
   .banner::before { content: ''; position: absolute; inset: 0; z-index: -1; background: radial-gradient(640px 440px at 80% 52%, var(--glow), transparent 72%); }
 
   /* Identity */
-  .id { position: absolute; left: 72px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; }
+  .id { position: absolute; left: 72px; top: 0; bottom: 60px; width: 560px; display: flex; flex-direction: column; justify-content: center; }
   .brand { display: flex; align-items: center; gap: 18px; }
   .brand img { width: 92px; height: 92px; margin-left: -10px; }
   .brand div { display: flex; flex-direction: column; gap: 4px; }
@@ -51,6 +51,13 @@
   .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
   .chips span { padding: 6px 10px; border: 1px solid var(--strong); font: 500 10.5px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text2); }
   .chips .os { border-color: var(--border); color: var(--text3); }
+
+  /* Sentry signature: the agency mask, its wordmark (outlined from the site font) and its address */
+  .sentry { position: absolute; left: 72px; bottom: 34px; display: flex; align-items: center; gap: 12px; color: var(--text); }
+  .sentry img { height: 30px; }
+  .sentry .wm { height: 12px; fill: currentColor; }
+  .sentry i { width: 1px; height: 16px; margin: 0 4px; background: var(--strong); }
+  .sentry .url { font: 400 12.5px/1 var(--mono); color: var(--text2); }
 
   /* 3D stage */
   .stage { position: absolute; inset: 0; perspective: 1300px; perspective-origin: 640px 200px; }
@@ -129,10 +136,18 @@
 
 <div class="banner">
   <div class="id">
-    <div class="brand"><img src="logo-engraved.svg" alt=""><div><span>AirSafe</span><em class="cap" style="font-style: normal">A Sentry project</em></div></div>
+    <div class="brand"><img src="logo-engraved.svg" alt=""><div><span>AirSafe</span></div></div>
     <p class="slogan">Stay safe in your Airbnb rental.</p>
     <p>Finds hidden cameras and trackers from your laptop,<br>without nmap or admin rights.</p>
     <div class="chips"><span>Local network</span><span>Bluetooth LE</span><span>Wi-Fi</span><span class="os">Windows, Linux, macOS</span></div>
+  </div>
+
+  <div class="sentry">
+    <span class="cap">A project of</span>
+    <img src="sentry-mask.png" alt="">
+    <svg class="wm" viewBox="0 -707 3831 715" role="img" aria-label="Sentry"><path transform="scale(1,-1)" d="M30 146C48 97 94 48 161 19L194 83C150 101 115 131 99 170ZM310 389C177 411 120 439 120 509C120 592 188 635 298 635C300 635 302 635 304 635L351 702C334 705 316 707 298 707C125 707 48 612 48 509C49 381 160 342 297 317C434 292 493 271 493 196C493 97 383 64 309 64C306 64 308 64 305 64L269 -6C284 -7 295 -8 311 -8C440 -8 566 61 566 196C566 333 438 367 310 389ZM1175 700L716 700L716 628L1175 628ZM1144 386L716 386L716 314L1144 314ZM716 73L716 0L1181 0L1181 73ZM1816 178L1365 706L1356 706L1356 0L1428 0L1428 525L1879 -7L1888 -7L1888 700L1816 700ZM2033 700L2033 628L2540 628L2540 700ZM2250 0L2323 0L2323 512L2250 512ZM3194 0L3036 280C3120 311 3177 392 3177 483C3177 602 3089 700 2957 700C2840 700 2695 700 2695 700L2695 628L2957 628C3046 628 3102 562 3102 483C3102 405 3046 338 2957 338L2695 338L2695 0L2767 0L2767 266L2957 266C2959 266 2960 266 2961 266L3111 0ZM3587 266L3831 700L3748 700L3551 349L3355 700L3272 700L3515 266ZM3515 0L3588 0L3588 140L3515 140Z"/></svg>
+    <i></i>
+    <span class="url">sentry-agency.com</span>
   </div>
 
   <div class="stage">
